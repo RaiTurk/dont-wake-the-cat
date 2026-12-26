@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self' https://raiturk.github.io">
+<meta name="cat-feed" content="https://raiturk.github.io/rai-cat-news/cat.json">
+<title>Don’t wake the cat</title>
+<meta name="description" content="One cat, asleep on the computers of everyone who has the app. The longer it sleeps, the bigger it gets.">
+<link rel="canonical" href="https://raiturk.github.io/dont-wake-the-cat/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://raiturk.github.io/dont-wake-the-cat/">
+<meta property="og:title" content="Don’t wake the cat">
+<meta property="og:description" content="One cat, asleep on the computers of everyone who has the app. The longer it sleeps, the bigger it gets.">
+<meta property="og:image" content="https://raiturk.github.io/dont-wake-the-cat/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An orange cat asleep under big letters: Please do not wake this cat.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@RaiTurk_">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="page.css">
+<script type="module" src="main.mjs"></script>
+</head>
+<body>
+<header class="top"><span class="brand"><img src="icon.png" alt="" width="28" height="28">Rai Community</span><span>Community project by <a href="https://x.com/RaiTurk_">@RaiTurk_</a></span></header>
+<main>
+<section class="head"><h1 id="title">Whatever you do, don’t wake the cat.</h1><p id="lead">It is the same cat on every computer that has the app. The longer it sleeps, the bigger it gets. If one person wakes it, it wakes up for everybody.</p></section>
+<section class="now" aria-label="The cat right now">
+<div class="time"><div id="time"></div><p id="fresh" class="muted"></p></div>
+<div class="scene" id="scene"></div>
+<div class="act"><div class="buttons" id="buttons"><a class="button primary" href="#get">Get the app</a></div><p id="note">This page only lets you watch. Waking the cat takes the app.</p></div>
+</section>
+<section class="row"><h2>How it works</h2><ol class="steps">
+<li><h3>It sleeps and grows</h3><p>Every hour asleep makes it a little bigger.</p></li>
+<li><h3>One wake-up each</h3><p>Keep the app open for 24 hours in total and your computer can wake the cat once. Breaks are fine. The next time is at least 30 days later.</p></li>
+<li><h3>It wakes up for everybody</h3><p>Everyone with the app sees your nickname. Ten minutes later the cat falls asleep again, small.</p></li>
+</ol></section>
+<section class="row" id="past-row" hidden><div><h2>Past sleeps</h2><p id="longest" class="longest"></p></div><div id="past"></div></section>
+<section class="row"><h2>Where it lives</h2><div><p class="home">No central server runs this cat. It lives on the computers of people who keep the app open. <a href="https://www.holochain.org/">Holochain</a> makes that possible.</p><p>This page is an ordinary website that shows you the cat. If the page goes down, the cat keeps sleeping.</p></div></section>
+<section class="row" id="get"><div><h2>Get the app</h2><p class="muted">Free. Version 0.6.10, a test build.</p></div><div><p class="intro">Rai Community is a desktop app that its own members keep running by leaving it open. The cat is one of its tabs.</p>
+<ul class="files">
+<li><h3>Windows</h3><div><p><a href="https://github.com/RaiTurk/rai-community-app/releases/download/v0.6.10/org.raicommunity.next-0.6.10-setup.exe">Windows 10 or 11</a></p><p>The installer is not signed, so Windows may show a warning. If you trust the download, choose <em>More info</em>, then <em>Run anyway</em>.</p></div></li>
+<li><h3>Mac</h3><div><p><a href="https://github.com/RaiTurk/rai-community-app/releases/download/v0.6.10-macos/Rai-Community-0.6.10-macOS-arm64.dmg">Apple silicon (M1 or later)</a> <a href="https://github.com/RaiTurk/rai-community-app/releases/download/v0.6.10-macos/Rai-Community-0.6.10-macOS-x64.dmg">Intel</a></p><p>macOS 12 or newer. Drag the app to Applications. It is not signed with an Apple Developer ID, so your Mac may block the first launch. If you trust the download, go to <em>System Settings</em>, then <em>Privacy &amp; Security</em>, and click <em>Open Anyway</em>.</p></div></li>
+<li><h3>Linux</h3><div><p><a href="https://github.com/RaiTurk/rai-community-app/releases/download/v0.6.10-linux/rai-community_0.6.10_amd64.deb">Intel or AMD .deb</a> <a href="https://github.com/RaiTurk/rai-community-app/releases/download/v0.6.10-linux/rai-community_0.6.10_arm64.deb">ARM .deb</a></p><p>For Debian, Ubuntu and Kali. The <a href="https://github.com/RaiTurk/rai-community-app/releases/tag/v0.6.10-linux">Linux release page</a> has the install commands.</p></div></li>
+</ul></div></section>
+</main>
+<footer>Devices find each other through public helper servers. Not an official Holochain app or website. <a href="https://github.com/RaiTurk/rai-community-app">Source code and checksums</a></footer>
+<p id="live" class="sr-only" role="status"></p>
+</body>
+</html>
