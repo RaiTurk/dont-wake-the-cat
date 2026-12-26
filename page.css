@@ -33,6 +33,13 @@ a{color:var(--ink);font-weight:600;text-underline-offset:4px}
 .button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;border:2px solid var(--ink);border-radius:0;background:#ffffff;color:var(--ink);font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
 .button.primary{border-color:var(--accent);background:var(--accent);color:#ffffff}
 .button:hover{text-decoration:underline}
+dialog{width:min(620px,calc(100vw - 32px));max-height:calc(100dvh - 32px);margin:auto;padding:24px 28px 26px;overflow:auto;border:2px solid var(--ink);border-radius:0;background:#ffffff;color:var(--ink)}
+dialog::backdrop{background:rgb(17 17 17/.6)}
+dialog .scene{max-width:400px;margin:0 0 18px}
+dialog h2{font-size:32px;font-weight:600;line-height:1.05;letter-spacing:-.035em;text-wrap:balance}
+dialog p{margin-top:10px;text-wrap:pretty}
+#wake-note{font-size:15px;color:var(--muted)}
+#wake-note:not(:empty){margin-top:18px}
 #note{margin-top:14px;max-width:42ch;text-wrap:balance}
 
 .row{display:grid;grid-template-columns:270px minmax(0,1fr);gap:16px 40px;border-top:2px solid var(--ink);padding:14px 0 44px}

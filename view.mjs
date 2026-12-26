@@ -47,10 +47,12 @@ export function view(feed, now, { tried = true, zone } = {}) {
   }
   const alt = !known ? 'The outline of a cat, next to a person' : s.awake ? 'An orange cat, awake, next to a person for size' : 'An orange cat asleep on a cushion, next to a person for size';
   const scene = catDrawing({ kind: !known ? 'unknown' : s.awake ? 'awake' : 'asleep', sleepMs: s.awake ? last.sleptMs : s.sleepMs, you: 'You', alt });
+  // Behind the button: the cat opens one eye, as in the app when somebody holds the button there.
+  const peek = !known || s.awake ? scene : catDrawing({ kind: 'peeking', sleepMs: s.sleepMs, you: 'You', alt: 'An orange cat that has opened one eye, next to a person for size' });
   const wakes = s.wakes.slice(0, 10), max = Math.max(1, ...wakes.map(w => w.sleptMs));
   const past = !known ? '' : !wakes.length ? '<p class="home">Nobody has woken it yet.</p>'
     : `<ol class="past">${wakes.map(w => `<li><span class="muted">${day(w.at, zone)}</span><svg viewBox="0 0 100 14" preserveAspectRatio="none" aria-hidden="true"><rect width="${Math.max(1.5, Math.round(w.sleptMs / max * 1000) / 10)}" height="14" fill="#ee9540"/></svg><span>${spanText(w.sleptMs)}</span></li>`).join('')}</ol><p class="muted">The app shows who woke it.</p>`;
-  return { screen, title, tab, lead, time: (label ? `<h2>${label}</h2>` : '') + time, fresh, scene, past, longest: known && wakes.length ? `Longest sleep: ${spanText(s.longestMs)}` : '' };
+  return { screen, title, tab, lead, time: (label ? `<h2>${label}</h2>` : '') + time, fresh, scene, peek, button: screen === 'awake' ? 'Get the app' : 'Wake the cat', past, longest: known && wakes.length ? `Longest sleep: ${spanText(s.longestMs)}` : '' };
 }
 
 export function shareText(feed, now) {
